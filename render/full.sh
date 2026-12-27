@@ -1,0 +1,2 @@
+cd /home/user/basta/render
+{ for k in sharp angles messy exam; do echo "kits.py $k 44 100"; done; echo "box.py 48 100 0-4"; echo "box.py 48 100 4-7"; echo "box.py 48 100 7-10"; for k in sharp_t angles_t messy_t exam_t; do echo "kits.py $k 40 100"; done; for a in 0 12 24 36; do echo "shave.py $a $((a+12)) 1 36 80"; done; } | xargs -P3 -I{} sh -c 'python3 {} >/dev/null 2>>out/err.txt; echo "$(date +%T) {}" >> out/done.txt'

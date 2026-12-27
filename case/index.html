@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Basta case study</title>
+<meta name="claude:search" content="Case study for Basta, a school shop concept by Rash Studio told as one evening. It covers the idea, the first version that was dropped, the look, the 3D objects, three class lists, the checkout and the ending. Full-width bands of bright colour follow the clock from afternoon to morning.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ff9440">
+<style>
+@font-face{font-family:Bagel;src:url(fonts/bagel.woff2);font-display:swap}
+@font-face{font-family:Albert;src:url(fonts/albert.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Kalam;src:url(fonts/kalam.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:KalamD;src:url(fonts/kalam-dev.woff2);font-weight:700;font-display:swap;unicode-range:U+0900-097F}
+:root{color-scheme:light;--ink:#1c1a3a;--paper:#fff6e0;--red:#d8261a}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:#ff9440;color:var(--ink);font:500 18px/1.55 Albert,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h1,h2{font:400 clamp(36px,4.6vw,66px)/1.02 Bagel,system-ui;text-wrap:balance}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.w{max-width:1320px;margin:auto;padding:0 clamp(18px,4vw,56px)}
+header .w{display:flex;justify-content:space-between;gap:20px;padding-block:18px;font-size:16px;font-weight:700}
+section{overflow-x:clip;background:var(--c);color:var(--t,var(--ink));padding-top:clamp(60px,8vw,120px)}
+.t{display:grid;grid-template-columns:5fr 6fr;gap:24px 6vw;align-items:start;padding-bottom:clamp(34px,4.5vw,64px)}
+.t time{display:block;font:700 26px/1 Kalam,cursive;margin-bottom:14px}
+.t p+p{margin-top:16px}.t div{max-width:620px}
+.lead{font-size:clamp(21px,1.9vw,27px);line-height:1.4}
+dl.w{display:grid;grid-template-columns:repeat(4,auto);gap:18px 40px;padding-bottom:clamp(50px,6vw,90px)}
+dt{font-size:15px}dd{margin:0;font-weight:800}
+.pad{padding-bottom:clamp(60px,8vw,120px)}
+/* the look */
+.look{display:grid;grid-template-columns:7fr 5fr;gap:0}
+.look>div{padding:clamp(24px,4vw,60px)}
+.big{font:400 clamp(90px,16vw,250px)/.82 Bagel;color:var(--red)}
+.fonts{display:grid;gap:34px;align-content:center;background:var(--paper)}
+.fonts b{display:block;font-weight:400;font-size:clamp(32px,3.4vw,50px);line-height:1.1}
+.lab{background:var(--paper);border:10px solid #b5662b;border-radius:10px;width:min(100%,440px);padding:18px 26px 20px;color:#1d2f9a;font:700 clamp(38px,4.4vw,62px)/1.15 Kalam,KalamD,cursive;margin-top:46px}
+.hours{display:grid;grid-template-columns:repeat(7,1fr);list-style:none;padding:0}
+.hours li{padding:22px 14px 90px 18px;font-weight:700;font-size:16px;line-height:1.3}
+.hours span{display:block;font:700 21px/1.2 Kalam,cursive}
+/* objects */
+.kit{position:relative;aspect-ratio:1440/700;max-width:1500px;margin:auto}
+.kit img{position:absolute;width:var(--w);left:var(--x);top:var(--y);rotate:var(--r,0deg)}
+.covers{display:grid;grid-template-columns:repeat(9,1fr);max-width:1500px;margin:auto;padding:0 2vw}
+.covers img:nth-child(odd){rotate:-2deg}.covers img:nth-child(even){rotate:1.6deg;translate:0 5%}
+/* classes */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,30px)}
+.three h3{font:400 30px/1.1 Bagel;margin:18px 0 6px}.three p{font-size:17px}
+.bars{padding:0;list-style:none;margin-top:16px;font-weight:800}
+.bars li{margin-top:8px}.bars i{display:block;height:14px;background:var(--red);width:var(--n);margin-top:2px}
+.ph{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,2vw,30px);max-width:1180px;margin:auto}
+.go{display:inline-block;background:var(--ink);color:#fff;font-weight:800;font-size:19px;padding:17px 28px;border-radius:10px;text-decoration:none;box-shadow:0 5px #a87400}
+footer{background:#ffc420;padding-bottom:40px;font-size:16px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}footer a{padding:10px 0}
+@media(max-width:760px){.t,.look,.three{grid-template-columns:minmax(0,1fr)}dl.w{grid-template-columns:1fr 1fr}.hours{grid-template-columns:1fr}.hours li{padding:12px 18px;display:flex;justify-content:space-between}
+.ph{grid-template-columns:1fr 1fr}.covers{grid-template-columns:repeat(3,1fr);gap:8px 0}.ph img:nth-child(3n+1){display:none}.kit{aspect-ratio:1/1.25}.kit img{width:var(--mw,var(--w));left:var(--mx,var(--x));top:var(--my,var(--y))}.three>div+div{margin-top:18px}header .w{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="https://rashstudio.in">RASH Studio</a><span>Self-initiated concept, not client work</span></div></header>
+<main>
+<h1>Basta</h1>
+<picture><source media="(max-width:760px)" srcset="img/cover_m.webp"><img src="img/cover.webp" width="2000" height="951" alt="A blue canvas school bag labelled Asha on a brass hook, between the giant letters of the word Basta"></picture>
+<div style="background:#d47b36">
+<div class="w t" style="padding-top:clamp(36px,5vw,70px)"><p class="lead">A school shop told as one evening. You name the bag, fill it, check it and pack it with your own hands.</p>
+<div><p>Basta is the Nepali and Hindi word for a school bag. We made the name, the identity, every object in 3D, and a shop where the order is something you pack rather than a list you submit.</p></div></div>
+<dl class="w"><div><dt>Type</dt><dd>Concept project</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Scope</dt><dd>Naming, identity, 3D, story, website</dd></div><div><dt>Built with</dt><dd>Blender, JavaScript, GSAP</dd></div></dl>
+</div>
+
+<section style="--c:#fff6e0" class="pad"><div class="w t" style="padding-bottom:0"><h2>The first version was only fun to watch</h2><div><p>It had three bright screens. A pencil sharpened itself, a tin filled up, and everything bounced. People could play with it, but nothing they did mattered.</p><p>So we kept the objects and threw away the site. The new rule was simple: every action has to change what ends up in the bag.</p><p>That led to the evening everyone remembers, the night before school. It already has an order, a deadline and an ending. Seven steps, one wall, and a clock that runs from half past five to the morning bell.</p></div></div></section>
+
+<section style="--c:#ff9440"><div class="w t"><h2><time>5:30 pm</time>It starts with a name</h2><div><p>The bag hangs on its hook, empty, with “Not yet” written across the wall. Type a name and it appears on the label in handwriting straight away.</p><p>From then on the shop belongs to that child. The same name is stamped on the pencil, written on every book and called out at the door.</p></div></div>
+<picture><source media="(max-width:760px)" srcset="img/p_bag.webp" width="780" height="1688"><img src="img/bag.webp" width="2000" height="1250" loading="lazy" alt="The first step: a blue school bag labelled Asha with fields for a name and class"></picture></section>
+
+<section style="--c:#fff6e0;padding-top:0" id="look"><div class="w t" style="padding-top:clamp(60px,8vw,120px)"><h2>Fat letters, brown paper, school ink</h2><div><p>The look comes from the stationery itself. Lettering as round as a new eraser, a label from the front of an exercise book, and folder tabs for the menu.</p><p>The colours are the evening. One wall changes from late sun to night and back to morning, so you always know how close bedtime is.</p></div></div>
+<div class="board"><div class="look"><div style="background:#ffc420"><p class="big">Basta</p><p class="lab">Asha<br>आशा</p></div>
+<div class="fonts"><p><b style="font-family:Bagel">Got everything?</b>Bagel Fat One, for everything the shop shouts</p><p><b style="font-weight:700">Tap a book to cover it.</b>Albert Sans, for instructions and prices</p><p><b style="font-family:Kalam;font-weight:700;color:#1d2f9a">3 covered books</b>Kalam, for anything a hand would write, in English and Nepali</p></div></div>
+<ol class="hours" id="hours"></ol></div></section>
+
+<section style="--c:#0a7c50;--t:#fff"><div class="w t"><h2><time>6:15 pm</time>A pencil of their own</h2><div><p>Pick a colour and turn the pencil in the sharpener. The shaving is one long curl of wood with the paint still on its edge, drawn in 24 positions and four colours, so it follows your finger.</p><p>Then the name goes on in gold, one letter at a time.</p></div></div>
+<picture><source media="(max-width:760px)" srcset="img/p_pencil.webp" width="780" height="1688"><img src="img/pencil.webp" width="2000" height="1250" loading="lazy" alt="A blue pencil turning in a metal sharpener with a curl of shaving"></picture></section>
+
+<section style="--c:#ff86b4" id="classes" class="pad"><div class="w t"><h2><time>7:00 pm</time>Three classes, three different evenings</h2><div><p>There is no cart page. Things go from the shelf into the tin, and land where they would really lie. The class list shows what is still needed.</p><p>The class you chose at the start decides the shelf, the books, the bill and the weight on a child’s back. Samosa money is free, and optional.</p></div></div>
+<div class="w"><div class="three" id="three"></div></div></section>
+
+<section style="--c:#0c6f7c;--t:#fff" class="pad"><div class="w t"><h2><time>7:45 pm</time>Brown paper, one label each</h2><div><p>Covering new books in brown paper is a yearly ritual in many South Asian homes. Tap a book and the paper folds over it, left then right. The label already knows the name, class and subject.</p><p>We drew nine covers knowing they would all be hidden. That is the joke, and also the truth.</p></div></div>
+<div class="covers" id="covers"></div></section>
+
+<section style="--c:#4b2a86;--t:#fff"><div class="w t"><h2><time>8:30 pm</time>A checkout you can see</h2><div><p>Everything is laid out from above beside a handwritten bill. Anything missing from the class list is a pale shape in its proper place, and one tap adds it.</p><p>It answers the only question that matters at this hour: have we forgotten anything?</p></div></div>
+<picture><source media="(max-width:760px)" srcset="img/p_check.webp" width="780" height="1688"><img src="img/check.webp" width="2000" height="1250" loading="lazy" alt="The Class 10 order laid out from above: stationery, a clipboard, ink, five covered books and one pale missing shape, beside a bill"></picture></section>
+
+<section style="--c:#5b2c93;--t:#fff" id="objects" class="pad"><div class="w t"><h2>Every object is ours</h2><div><p>Nothing here is a stock photo or a downloaded model. We built each thing in Blender, measured in centimetres, so a ruler fits the tin and an exam clipboard does not. It slides underneath instead.</p><p>The jokes are printed on them: a coin worth ten samosas, and an exam paper that begins with “Do not panic.”</p></div></div>
+<div class="board" style="background:#5b2c93"><div class="kit" id="kit"></div></div></section>
+
+<section style="--c:#6b1233;--t:#fff"><div class="w t"><h2><time>9:00 pm</time>You do the last part yourself</h2><div><p>Hold the button and the books and tin drop in while the weight climbs. Let go and it waits. A Class 1 bag ends at about 1.5 kg and a full Class 10 bag at 2.9 kg, and you feel the difference in how long you hold.</p><p>With a keyboard, one press packs it all. If someone has asked for less motion, the steps change without the bouncing.</p></div></div>
+<picture><source media="(max-width:760px)" srcset="img/p_pack.webp" width="780" height="1688"><img src="img/pack.webp" width="2000" height="1250" loading="lazy" alt="A covered book dropping into the open bag at night, beside the words Get in"></picture></section>
+
+<section style="--c:#fff6e0" class="pad"><div class="w t"><h2>One hand, on a phone</h2><div><p>Phones get their own layout: the tabs move to the bottom, the shelf sits under your thumb and the bill shrinks to a total. Every button is at least 44 pixels tall.</p></div></div>
+<div class="w ph"><img src="img/p_bag.webp" width="780" height="1688" loading="lazy" alt="Phone: naming the bag"><img src="img/p_tin.webp" width="780" height="1688" loading="lazy" alt="Phone: filling the tin"><img src="img/p_books.webp" width="780" height="1688" loading="lazy" alt="Phone: covering the books"><img src="img/p_pack.webp" width="780" height="1688" loading="lazy" alt="Phone: packing the bag"></div></section>
+
+<section style="--c:#ffc420"><div class="w t"><h2><time>7:00 am</time>Then the bag leaves</h2><div><p>There is no order number. The wall fills with sunlight, you ring the bell, and the bag bounces off to school. The last thing on screen is an empty hook.</p></div></div>
+<picture><source media="(max-width:760px)" srcset="img/p_bye.webp" width="780" height="1688"><img src="img/bye.webp" width="2000" height="1250" loading="lazy" alt="The bag leaving a yellow wall beside the word Bye"></picture></section>
+
+<section style="--c:#ffc420" class="pad"><div class="w t" style="padding-bottom:0"><h2>What we would test next</h2><div><p>The class lists, with parents and teachers, because every school’s list is different. And whether a child would rather do the packing than watch a parent do it.</p><p style="margin-top:34px"><a class="go" href="https://claude.ai/artifact/WRnHNCMXzVufheUkUhT3jM">Pack a bag yourself</a></p></div></div></section>
+</main>
+<footer><div class="w"><p>Basta is a self-initiated concept by RASH Studio. It is not a real shop: prices are examples, and nothing is ordered or charged.</p><a href="https://rashstudio.in">rashstudio.in</a></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i)
+$('hours').innerHTML=[['5:30 pm','Orange','#ff9440'],['6:15 pm','Green','#0a7c50',1],['7:00 pm','Pink','#ff86b4'],['7:45 pm','Teal','#0c6f7c',1],['8:30 pm','Purple','#4b2a86',1],['9:00 pm','Maroon','#6b1233',1],['7:00 am','Yellow','#ffc420']].map(([t,n,c,w])=>`<li style="background:${c};${w?'color:#fff':''}"><span>${t}</span>${n}</li>`).join('')
+$('three').innerHTML=[['Class 1','Crayons, a glue stick, a rhymes book and a drawing book.','Rs 2,175','1.5 kg',1.5,'crayons, paintbrush, glue stick, eraser and sharpener'],['Class 6','The first geometry set, compass and all.','Rs 2,375','1.8 kg',1.8,'ruler, protractor, set square, compass, eraser and sharpener'],['Class 10','Fountain pen, real ink, an exam clipboard and six subjects.','Rs 3,125','2.9 kg',2.9,'fountain pen, ink bottle, ruler, compass and an exam clipboard tucked underneath']].map(([n,t,r,k,v,a],i)=>`<div><img src="img/tin${i}.webp" width="1100" height="646" loading="lazy" alt="The ${n} tin: ${a}"><h3>${n}</h3><p>${t}</p><ul class="bars"><li>${r}, full list</li><li>${k} on the shoulders<i style="--n:${v/2.9*100}%"></i></li></ul></div>`).join('')
+$('covers').innerHTML=['maths','science','english','nepali','art','rhymes','drawing','accounts','computer'].map(n=>`<img src="img/k_${n}.webp" width="727" height="900" loading="lazy" alt="${n[0].toUpperCase()+n.slice(1)} exercise book">`).join('')
+/* name, alt, then x y w turn, then phone x y w */
+$('kit').innerHTML=[['i_clipboard','Exam clipboard',3,4,21,-5,2,2,40],['i_pencil_blue','Blue pencil',28,3,44,3,40,5,58],['i_ruler','Wooden ruler',27,17,40,-3,42,17,56],['i_protractor','Protractor',27,39,25,6,2,46,46],['i_ink','Bottle of ink',72,6,20,0,62,26,38],['i_square','Set square',54,38,15,-8,52,56,26],['i_compass','Compass',69,45,9,14,80,54,17],['i_glue','Glue stick',78,50,19,-9,3,73,44],['i_pen','Fountain pen',27,78,28,-4,40,76,56],['i_brush','Paintbrush',4,72,24,-14,42,88,54],['i_red','Red crayon',5,88,17,5,4,91,34],['i_eraser','Eraser',54,79,13,7,43,31,22],['i_sharpener','Sharpener',68,83,10,-10,47,43,17],['i_coin','Samosa coin',84,79,9,12,82,79,15]].map(([f,a,x,y,w,r,mx,my,mw])=>`<img src="img/${f}.webp" loading="lazy" alt="${a}" style="--x:${x}%;--y:${y}%;--w:${w}%;--r:${r}deg;--mx:${mx}%;--my:${my}%;--mw:${mw}%">`).join('')
+}
+</script>
+</body>
+</html>

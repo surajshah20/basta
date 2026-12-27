@@ -1,0 +1,2 @@
+cd /home/user/basta/render
+{ echo bag:closed;echo top:pencil;echo book:kraft;echo tin:x;echo bag:back;echo bag:front;for b in Maths Science English Nepali Art;do echo book:$b|tr A-Z a-z;done;for t in protractor square ruler compass pen eraser sharpener coin;do echo top:$t;done;echo bag:hook;for f in 1 2 3 4 5 6 7;do echo bag:f$f;done; } | xargs -P3 -I{} sh -c 'python3 story.py {} 30 >/dev/null 2>>out/err2.txt; echo "$(date +%T) {}">>out/done2.txt'
